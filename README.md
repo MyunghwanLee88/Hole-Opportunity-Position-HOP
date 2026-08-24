@@ -4,9 +4,9 @@
 
 This repository provides the official implementation and dataset for the paper:
 
-> Lee, M., Lee, G. M., Cavusoglu, H., & Seidel, M.-D. L. "Computational Framework for Measuring Strategic Opportunities Based on Structural Hole Theory." *Forthcoming in Journal of Management Information Systems (JMIS).*
+> Lee, M., Lee, G. M., Cavusoglu, H., & Seidel, M.-D. L. "Computational Framework for Measuring Strategic Opportunities Based on Structural Hole Theory." *Journal of Management Information Systems (JMIS) 43(3): 923-957*
 
-📄 [SSRN Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6625299)
+📄 [Pulblished online](https://www.tandfonline.com/doi/full/10.1080/07421222.2026.2692278)
 
 ---
 
